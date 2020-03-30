@@ -1,0 +1,27 @@
+
+## General Task List
+
+Updated March 30, 2020
+
+- [X] Create NNA branch in RASM
+- [X] Establish CTSM github repo for project (https://github.com/nna-rivers/CTSM)
+  - [ ] Establish process for updates to NNA CTSM repo and updates from CESM CTSM repo
+- [X] Setup input data space on cheyenne for NNA (/glade/p/ral/hap/common_data/rasm)
+- [X] Port RASM to cheyenne, get RASM test suite working focused on RI and RF configurations
+- [ ] Port CTSM into RASM and run with CESM f19_g17 I (NI_CLMG) compset
+  - [ ] Validate
+  - [ ] Sort out namelist file setup
+- [ ] Generate CTSM Arctic 50km input datasets
+- [ ] Run RASM with CTSM 50km Arctic Grid
+  - [ ] w5a_w5a NI
+  - [ ] w5a_w5a NIR
+  - [ ] w5a_a94 NFR
+- [ ] Generate CTSM Alaska 12km input datasets
+- [ ] Run RASM with CTSM 12km Alaska Grid
+  - [ ] datm+CTSM
+  - [ ] WRF+CTSM
+- [ ] Generate CTSM Alaska 4km input datasets
+- [ ] Run RASM with CRSM 4km Alaska Grid
+  - [ ] datm+CTSM
+  - [ ] WRF+CTSM
+
