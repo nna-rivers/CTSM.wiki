@@ -7,6 +7,7 @@ This summarizes how to checkout the RASM/CTSM model and setup a case.   This wor
 ### To check out:
 
 ```
+setenv NPSREPO https://svn.nps.edu/repos/racm
 svn co $NPSREPO/rasm/branches/nna rasm_nna
 cd rasm_nna/models/lnd
 git clone https://github.com/apcraig/ctsm
