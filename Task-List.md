@@ -21,7 +21,7 @@ Updated March 30, 2020
   - [ ] datm+CTSM
   - [ ] WRF+CTSM
 - [ ] Generate CTSM Alaska 4km input datasets
-- [ ] Run RASM with CRSM 4km Alaska Grid
+- [ ] Run RASM with CTSM 4km Alaska Grid
   - [ ] datm+CTSM
   - [ ] WRF+CTSM
 
