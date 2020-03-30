@@ -28,3 +28,11 @@ cd $casename
 ./*.build
 ./*.submit
 ```
+
+### To run the test suite:
+
+```
+cd rasm_nna/scripts
+./create_test_suite -input_list cheyenne.nna.auxtest -testid nnat20 -generate rasm_nnat20 -compare rasm_nnat10
+```
+
