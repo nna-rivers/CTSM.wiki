@@ -8,7 +8,7 @@ Updated March 30, 2020
   - [ ] Establish process for updates to NNA CTSM repo and updates from CESM CTSM repo
 - [X] Setup input data space on cheyenne for NNA (/glade/p/ral/hap/common_data/rasm)
 - [X] Port RASM to cheyenne, get RASM test suite working focused on RI and RF configurations
-- [ ] Port CTSM into RASM and run with CESM f19_g17 I (NI_CLMG) compset
+- [X] Port CTSM into RASM and run with CESM f19_g17 I (NI_CLMG) compset
   - [ ] Validate
   - [ ] Sort out namelist file setup
 - [ ] Generate CTSM Arctic 50km input datasets
