@@ -1,3 +1,3 @@
 Welcome to the CTSM wiki!
 
-[Setting up a Case](Setting-Up-A-Case)
+[Checking Out the Source Code and Setting up a Case](Setting-Up-A-Case)
