@@ -10,7 +10,7 @@ Updated March 30, 2020
 - [X] Port RASM to cheyenne, get RASM test suite working focused on RI and RF configurations
 - [X] Port CTSM into RASM and run with CESM f19_g17 I (NI_CLMG) compset
   - [ ] Validate
-  - [ ] Sort out namelist file setup
+  - [ ] Sort out namelist file setup (move to build-namelist)
 - [ ] Generate CTSM Arctic 50km input datasets
 - [ ] Run RASM with CTSM 50km Arctic Grid
   - [ ] w5a_w5a NI
