@@ -11,11 +11,12 @@ Updated March 30, 2020
 - [X] Port CTSM into RASM and run with CESM f19_g17 I (NI_CLMG) compset
   - [ ] Validate
   - [ ] Sort out namelist file setup (move to build-namelist)
-- [ ] Generate CTSM Arctic 50km input datasets
+- [X] Generate CTSM Arctic 50km input datasets
 - [ ] Run RASM with CTSM 50km Arctic Grid
-  - [ ] w5a_w5a NI
-  - [ ] w5a_a94 NIR
+  - [X] w5a_w5a NI
+  - [X] w5a_a94 NIR
   - [ ] w5a_a94 NFR
+- [ ] CTSM exact restart testing
 - [ ] Generate CTSM Alaska 12km input datasets
 - [ ] Run RASM with CTSM 12km Alaska Grid
   - [ ] datm+CTSM
