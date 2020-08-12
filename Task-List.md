@@ -14,7 +14,7 @@ Updated March 30, 2020
 - [ ] Generate CTSM Arctic 50km input datasets
 - [ ] Run RASM with CTSM 50km Arctic Grid
   - [ ] w5a_w5a NI
-  - [ ] w5a_w5a NIR
+  - [ ] w5a_a94 NIR
   - [ ] w5a_a94 NFR
 - [ ] Generate CTSM Alaska 12km input datasets
 - [ ] Run RASM with CTSM 12km Alaska Grid
