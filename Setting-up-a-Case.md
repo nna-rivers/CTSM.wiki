@@ -1,8 +1,10 @@
 
 ## This summarizes how to checkout the model and setup a case.  
-### Updated March 30, 2020.
+### Updated Sept 18, 2020.
 
 This summarizes how to checkout the RASM/CTSM model and setup a case.   This works on cheyenne.
+
+***
 
 ### To check out:
 
@@ -19,6 +21,8 @@ edit src/fates/main/FatesInterfaceMod.F90
 ./genf90_script.csh
 ```
 
+***
+
 ### To setup a test case:
 
 ```
@@ -32,6 +36,8 @@ cd $casename
 ./*.submit
 ```
 
+***
+
 ### To run the test suite:
 
 ```
@@ -39,3 +45,65 @@ cd rasm_nna/scripts
 ./create_test_suite -input_list cheyenne.nna.auxtest -testid nnat20 -generate rasm_nnat20 -compare rasm_nnat10
 ```
 
+***
+
+### Setting up 50km RFR (WRF+VIC) and NFR (WRF+CTSM) test/debug configurations:
+
+RFR:
+
+```
+cd rasm_nna/scripts
+set casename = RFR50a
+./create_newcase -case $casename -res w5a_a94 -compset RFR -mach cheyenne_intel cheyenne_intel
+cd $casename
+./cesm_setup
+./xmlchange DOUT_S=FALSE,INFO_DBUG=2,HIST_OPTION=nsteps,HIST_N=1
+./*.build
+./*.submit
+```
+
+NFR:
+
+Same as RFR except use a different casename and the compset is NFR instead of RFR
+
+```
+set casename = NFR50a
+./create_newcase -case $casename -res w5a_a94 -compset NFR -mach cheyenne_intel cheyenne_intel
+cd $casename
+./cesm_setup
+./xmlchange DOUT_S=FALSE,INFO_DBUG=2,HIST_OPTION=nsteps,HIST_N=1
+./*.build
+./*.submit
+```
+
+Some tips:
+
+- casename can be any name you want.  It can be useful to setup a sequence of cases NFR50a, NFR50b, NFR50c, etc as progress is made to preserve earlier results for comparison.  You will have to setup and build each case from scratch.  In general, running a case multiple times (which is typical during debugging and testing) will overwrite prior results.  You do not have to use the variable casename above, that name can also be hardwired into the ./create_newcase command line.
+- The xmlchange noted above turns off short term archiving, increases some output in the log files, and turns on coupler history files each timestep.  These can also be changed by editing env_run.xml directly.
+- The run directory on cheyenne will be /glade/scratch/$username/$casename/run.  You can find log and history files there.
+- The coupler history file variable names have a particular naming convention.  "l2x" are fields sent to the coupler from the land model.  "x2l" are fields sent to the land model from the coupler.
+- WRF can take several minutes to build and it will always build from scratch when running *.build.  If changes are made to another component, you can turn off the WRF build by editing the *.build file.  Search for
+   ```
+     #--- Set component specific variables                                                         
+     if ( $model != cpl ) then
+   #  if ( $model != cpl && $model != atm) then                                                    
+   ```
+
+   and swap the if lines to
+
+   ```
+     #--- Set component specific variables                                                         
+  #   if ( $model != cpl ) then
+     if ( $model != cpl && $model != atm) then                                                      
+  ```
+  This is recommended if CTSM or any other model is being modified for debugging and testing when WRF remains unchanged.  The build process will speed up significantly.  Just remember that if you do want to recompile WRF at any point, you will need to change the lines back to their original state.  And, of course, you need to build WRF the first time you build any case.
+
+- The CTSM namelist file for this case is rasm_nna/models/lnd/ctsm/bld/namelist_files/lnd_in.wr50a.  This file is copied to /Buildconf/ctsmconf/lnd_in in the case directory and then to the run directory by Buildconf/ctsm.buildnml.csh.  ctsm.buildnml.csh is executed every time the model is built or run.  To modify the ctsm namelist, do the following
+   - edit Buildconf/ctsm.buildnml.csh and comment out the following line
+      ```
+      cp $CODEROOT/lnd/ctsm/bld/namelist_files/lnd_in.$RESOLUTION $CASEBUILD/ctsmconf/lnd_in
+      ```
+      at about line 32.  This will turn off the overwriting of the Buildconf/ctsmconf/lnd_in file from the version under models/lnd/ctsm/bld/namelist_files.
+   - edit Buildconf/ctsmconf/lnd_in, this file will automatically be copied into the run directory every time the model is run by line 49 of ctsm.buildnml.csh.
+   - remember that ctsm.buildnml.csh is executed when the model runs.   So if you change lnd_in (or other case settings) between the time you submit and the model runs, those changes will be used.
+       
