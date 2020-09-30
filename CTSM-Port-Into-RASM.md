@@ -1,5 +1,17 @@
 
-## Migration of CTSM to RASM
+## Recent Updates (Sept 30, 2020)
+
+CTSM
+
+- Modify
+  - add check for tiny negative precip values sent as coupling fields and set them to zero.  These values seems to be creating problems for the CTSM soil model.  Done in ctsm/src/cpl/mct/lnd_import_export.F90
+  - Add 50km input files and script support.  lnd_in is currently hardwired and the buildexe and buildnml are simple scripts NOT leveraging the configure and build-namelist infrastructure.
+  - Update logz0 coupling
+    - Calculate gridcell level momentum roughness length needed for WRF.  Merge z0m_actual_patch update from ctsm master, (added to ctsm 7/6/20 from Bill Sacks lilac_cap branch from 1/25/20.  Done via "git cherry-pick d1f8a1d31c7ede748"
+    - Rename coupling field from z0m_grc to logz0m_grc
+    - Convert p2g aggregation from z0m to log(z0m) to improve science consistent with VIC
+
+## Initial Migration of CTSM to RASM
 
 ```
 CTSM
