@@ -15,8 +15,9 @@ Updated March 30, 2020
 - [ ] Run RASM with CTSM 50km Arctic Grid
   - [X] w5a_w5a NI
   - [X] w5a_a94 NIR
-  - [ ] w5a_a94 NFR
-- [ ] CTSM exact restart testing
+  - [X] w5a_a94 NFR
+- [ ] Validate w5a_a94 NFR
+- [X] CTSM exact restart testing
 - [ ] Generate CTSM Alaska 12km input datasets
 - [ ] Run RASM with CTSM 12km Alaska Grid
   - [ ] datm+CTSM
