@@ -19,23 +19,26 @@
 
 - cd /glade/work/tcraig/mapping_cime/gen_mapping_files
 - see README.tc for some brief notes
-- create a "go.csh.$grida_$grido" file
+- create a "go.csh.nna12a_nna12a" type file
 - login to cheyenne node and run script
 ```
   qsub -I -l select=1:ncpus=36:mpiprocs=36 -l walltime=1:00:00 -q regular -A UCUB0089
-  ./go.csh.$grida_$grido
+  ./go.csh.nna12a_nna12a
   exit
 ```
 - verify output
 - copy mapping files to /glade/p/ral/hap/common_data/rasm/inputdata/cpl/cpl6/
+```
+  cp map*nna12a*.nc /glade/p/ral/hap/common_data/rasm/inputdata/cpl/cpl6/
+```
 
 
 ### Create domain files
 
 - cd /glade/work/tcraig/mapping_cime/gen_domain_files
 - see README.tc for brief notes
-- run gen_domain interactively
+- run gen_domain interactively and copy files to /glade/p/ral/hap/common_data/rasm/inputdata/share/domains
 ```
   ./gen_domain -m $NNADATA/inputdata/cpl/cpl6/map_nna12_TO_nna12_aave.201103.nc -o nna12 -l nna12
+  cp domain.*.nna12a /glade/p/ral/hap/common_data/rasm/inputdata/share/domains/
 ```
-
