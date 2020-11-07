@@ -59,3 +59,23 @@
   ./mksurfdata.pl -res usrspec -usr_gname nna12a -usr_gdate 201106
   cp surfdata_nna12a_hist_78pfts_CMIP6_simyr*.nc /glade/p/ral/hap/common_data/rasm/inputdata/lnd/clm2/surfdata/
 ```
+
+### Update rasm_nna branch
+
+- cd /glade/work/tcraig/NNA/rasm_nna
+- Add nna12a to rasm, modify
+  - scripts/ccsm_utils/Case.template/config_definition.xml
+  - scripts/ccsm_utils/Case.template/config_grid.xml
+  - scripts/ccsm_utils/Machines/config_pes.xml
+  - models/drv/bld/namelist_files/namelist_defaults_drv.xml
+- Add nna12a to ctsm, modify
+  - models/lnd/ctsm/bld/config_files/config_definition.xml
+  - models/lnd/ctsm/bld/namelist_files/namelist_defaults_clm.xml
+  - models/lnd/ctsm/bld/namelist_files/namelist_definition.xml
+- Create new ctsm lnd_in and ctsm.input_data_list files for the new resolution from existing files,
+```
+  cp models/lnd/ctsm/bld/namelist_files/lnd_in.wr50a models/lnd/ctsm/bld/namelist_files/lnd_in.nna12a
+  cp models/lnd/ctsm/bld/namelist_files/ctsm.input_data_list.wr50a models/lnd/ctsm/bld/namelist_files/ctsm.input_data_list.nna12a
+```
+- Edit the lnd_in and ctsm.input_data_list files and change at least the fatmlndfrc (domain.lnd) and the fsurdat (surfdata) filename.
+
