@@ -13,4 +13,28 @@
 - ./go.WRF2Scrip.csh to compile
 - ./WRF2Scrip to run
 - creates scrip grid file (ie. nna12a_201105.nc)
+- copy scrip grid file to /glade/p/cesmdata/cseg/mapping/grids/
+
+### Create conservative mapping file with appropriate ocean mask from scrip grid file
+
+- cd /glade/work/tcraig/mapping_cime/gen_mapping_files
+- see README.tc for some brief notes
+- create a "go.csh.$grida_$grido" file
+- login to cheyenne node
+```
+  qsub -I -l select=1:ncpus=36:mpiprocs=36 -l walltime=1:00:00 -q regular -A UCUB0089
+```
+- ./go.csh.$grida_$grido to run script
+- verify output
+- copy mapping files to /glade/p/ral/hap/common_data/rasm/inputdata/cpl/cpl6/
+
+
+### Create domain files
+
+- cd /glade/work/tcraig/mapping_cime/gen_domain_files
+- see README.tc for brief notes
+- run gen_domain interactively
+```
+  ./gen_domain -m $NNADATA/inputdata/cpl/cpl6/map_nna12_TO_nna12_aave.201103.nc -o nna12 -l nna12
+```
 
