@@ -20,11 +20,12 @@
 - cd /glade/work/tcraig/mapping_cime/gen_mapping_files
 - see README.tc for some brief notes
 - create a "go.csh.$grida_$grido" file
-- login to cheyenne node
+- login to cheyenne node and run script
 ```
   qsub -I -l select=1:ncpus=36:mpiprocs=36 -l walltime=1:00:00 -q regular -A UCUB0089
+  ./go.csh.$grida_$grido
+  exit
 ```
-- ./go.csh.$grida_$grido to run script
 - verify output
 - copy mapping files to /glade/p/ral/hap/common_data/rasm/inputdata/cpl/cpl6/
 
