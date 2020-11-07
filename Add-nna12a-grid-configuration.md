@@ -1,5 +1,5 @@
 
-Create scrip grid file from WRF grid file
+### Create scrip grid file from WRF grid file
 
 - cd /glade/work/tcraig/NNA/newgrid
 - edit WRF2Scrip.F90 "input settings" section
