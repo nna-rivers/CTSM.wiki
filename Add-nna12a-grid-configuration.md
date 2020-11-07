@@ -12,8 +12,10 @@
 ```
 - ./go.WRF2Scrip.csh to compile
 - ./WRF2Scrip to run
-- creates scrip grid file (ie. nna12a_201105.nc)
 - copy scrip grid file to /glade/p/cesmdata/cseg/mapping/grids/
+```
+  cp nna12a_201105.nc /glade/p/cesmdata/cseg/mapping/grids/
+```
 
 ### Create conservative mapping file with appropriate ocean mask from scrip grid file
 
@@ -42,3 +44,6 @@
   ./gen_domain -m $NNADATA/inputdata/cpl/cpl6/map_nna12_TO_nna12_aave.201103.nc -o nna12 -l nna12
   cp domain.*.nna12a /glade/p/ral/hap/common_data/rasm/inputdata/share/domains/
 ```
+
+### Create ctsm input files
+- 
