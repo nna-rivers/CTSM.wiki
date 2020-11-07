@@ -46,4 +46,16 @@
 ```
 
 ### Create ctsm input files
-- See https://github.com/nna-rivers/CTSM/issues
+- See https://github.com/nna-rivers/CTSM/issues/1
+- create ctsm map data
+```
+  cd /glade/work/tcraig/NNA/ctsm_master/tools/mkmapdata
+  emacs -nw go.mkmapdata.csh
+  qsub go.mkmapdata.csh  
+```
+- create ctsm surface datasets and copy surface datasets to /glade/p/ral/hap/common_data/rasm/inputdata/lnd/clm2/surfdata/
+```
+  cd ../mksurfdata_map
+  ./mksurfdata.pl -res usrspec -usr_gname nna12a -usr_gdate 201106
+  cp surfdata_nna12a_hist_78pfts_CMIP6_simyr*.nc /glade/p/ral/hap/common_data/rasm/inputdata/lnd/clm2/surfdata/
+```
