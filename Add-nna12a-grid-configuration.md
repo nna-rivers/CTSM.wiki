@@ -46,4 +46,4 @@
 ```
 
 ### Create ctsm input files
-- 
+- See https://github.com/nna-rivers/CTSM/issues
