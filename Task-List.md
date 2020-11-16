@@ -18,12 +18,16 @@ Updated March 30, 2020
   - [X] w5a_a94 NFR
 - [ ] Validate w5a_a94 NFR
 - [X] CTSM exact restart testing
-- [ ] Generate CTSM Alaska 12km input datasets
-- [ ] Run RASM with CTSM 12km Alaska Grid
-  - [ ] datm+CTSM
-  - [ ] WRF+CTSM
+- [X] Generate CTSM Alaska 12km input datasets
+- [X] Run RASM with CTSM 12km Alaska Grid
+  - [X] datm+CTSM (NI)
+  - [X] WRF+CTSM (NF)
+  - [ ] performance tuning
+  - [ ] validate science
 - [ ] Generate CTSM Alaska 4km input datasets
 - [ ] Run RASM with CTSM 4km Alaska Grid
   - [ ] datm+CTSM
   - [ ] WRF+CTSM
+  - [ ] performance tuning
+  - [ ] validate science
 
