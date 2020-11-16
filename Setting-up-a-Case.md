@@ -1,6 +1,6 @@
 
 ## This summarizes how to checkout the model and setup a case.  
-### Updated Sept 18, 2020.
+### Updated Nov 16, 2020.
 
 This summarizes how to checkout the RASM/CTSM model and setup a case.   This works on cheyenne.
 
@@ -54,7 +54,7 @@ RFR:
 ```
 cd rasm_nna/scripts
 set casename = RFR50a
-./create_newcase -case $casename -res w5a_a94 -compset RFR -mach cheyenne_intel cheyenne_intel
+./create_newcase -case $casename -res w5a_a94 -compset RFR -mach cheyenne_intel
 cd $casename
 ./cesm_setup
 ./xmlchange DOUT_S=FALSE,INFO_DBUG=2,HIST_OPTION=nsteps,HIST_N=1
@@ -68,13 +68,41 @@ Same as RFR except use a different casename and the compset is NFR instead of RF
 
 ```
 set casename = NFR50a
-./create_newcase -case $casename -res w5a_a94 -compset NFR -mach cheyenne_intel cheyenne_intel
+./create_newcase -case $casename -res w5a_a94 -compset NFR -mach cheyenne_intel
 cd $casename
 ./cesm_setup
 ./xmlchange DOUT_S=FALSE,INFO_DBUG=2,HIST_OPTION=nsteps,HIST_N=1
 ./*.build
 ./*.submit
 ```
+
+### Setting up NNA 12km NI (datm+CTSM) and NF (WRF+CTSM) test/debug configurations:
+
+NI:
+
+```
+cd rasm_nna/scripts
+set casename = NI12a
+./create_newcase -case $casename -res n12a_n12a -compset NI_CLMG -mach cheyenne_intel
+cd $casename
+./cesm_setup
+./xmlchange DOUT_S=FALSE,INFO_DBUG=2,HIST_OPTION=nsteps,HIST_N=1
+./*.build
+./*.submit
+```
+
+NF:
+
+```
+set casename = NF12a
+./create_newcase -case $casename -res n12a_n12a -compset NF -mach cheyenne_intel
+cd $casename
+./cesm_setup
+./xmlchange DOUT_S=FALSE,INFO_DBUG=2,HIST_OPTION=nsteps,HIST_N=1
+./*.build
+./*.submit
+```
+
 
 Some tips:
 
@@ -106,4 +134,6 @@ Some tips:
       at about line 32.  This will turn off the overwriting of the Buildconf/ctsmconf/lnd_in file from the version under models/lnd/ctsm/bld/namelist_files.
    - edit Buildconf/ctsmconf/lnd_in, this file will automatically be copied into the run directory every time the model is run by line 49 of ctsm.buildnml.csh.
    - remember that ctsm.buildnml.csh is executed when the model runs.   So if you change lnd_in (or other case settings) between the time you submit and the model runs, those changes will be used.
+- The WRF namelist file is defined in rasm_nna/models/atm/wrf/bld/wrf.buildnml.csh.  The namelist is catted from that file.  Be careful, there are two namelists, one for RASM 50/25km and the other for NNA 12km.  If you are going to modify that namelist settings, make sure you do it to the correct group.  The wrf.buildnml.csh file is copied into your $CASE/Buildconf directory.  You should edit that version if you are working in a case.  If you want those changes to take effect in future cases, you need to copy that file back to the models/atm/wrf/bld directory.
+
        
