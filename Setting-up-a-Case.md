@@ -78,7 +78,7 @@ cd $casename
 
 ### Setting up NNA 12km NI (datm+CTSM) and NF (WRF+CTSM) test/debug configurations:
 
-NI:
+NI (NI_CLMG):
 
 ```
 cd rasm_nna/scripts
