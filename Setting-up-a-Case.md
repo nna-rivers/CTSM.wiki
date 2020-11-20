@@ -23,7 +23,7 @@ edit src/fates/main/FatesInterfaceMod.F90
 
 ***
 
-### To setup a test case:
+### To setup a case:
 
 ```
 cd rasm_nna/scripts
