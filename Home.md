@@ -6,6 +6,6 @@ Some documentation:
 
 [Setting up a Case](Setting-Up-A-Case)
 
-[Modifications to CTSM to port into RASM](CTSM-Port-Into-RASM)
+[CTSM Port into RASM](CTSM-Port-Into-RASM)
 
 [Add nna12a grid configuration](Add-nna12a-Grid-Configuration)
