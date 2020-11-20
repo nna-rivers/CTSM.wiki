@@ -1,6 +1,6 @@
 
 ## This summarizes how to checkout the model and setup a case.  
-### Updated Nov 16, 2020.
+### Updated Nov 20, 2020.
 
 This summarizes how to checkout the RASM/CTSM model and setup a case.   This works on cheyenne.
 
@@ -12,9 +12,9 @@ This summarizes how to checkout the RASM/CTSM model and setup a case.   This wor
 setenv NPSREPO https://svn.nps.edu/repos/racm
 svn co $NPSREPO/rasm/branches/nna rasm_nna
 cd rasm_nna/models/lnd
-git clone https://github.com/apcraig/ctsm
+git clone https://github.com/nna-rivers/ctsm
 cd ctsm
-git checkout tc/rasm_port
+git checkout nna-rasm   (this should be the default branch)
 ./manage_externals/checkout_externals -e Externals_CLM.cfg 
 edit src/fates/main/FatesInterfaceMod.F90
    at line 862, change use CLMFatesParamInterfaceMod to use CLMFates_ParamInterfaceMod
