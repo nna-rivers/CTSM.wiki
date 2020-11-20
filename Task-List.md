@@ -1,7 +1,7 @@
 
 ## General Task List
 
-Updated March 30, 2020
+Updated Nov 20, 2020
 
 - [X] Create NNA branch in RASM
 - [X] Establish CTSM github repo for project (https://github.com/nna-rivers/CTSM)
@@ -11,6 +11,8 @@ Updated March 30, 2020
 - [X] Port CTSM into RASM and run with CESM f19_g17 I (NI_CLMG) compset
   - [ ] Validate
   - [ ] Sort out namelist file setup (move to build-namelist)
+  - [ ] Update to recent CTSM release
+  - [ ] Pull in hillslope mods
 - [X] Generate CTSM Arctic 50km input datasets
 - [X] Run RASM with CTSM 50km Arctic Grid
   - [X] w5a_w5a NI
