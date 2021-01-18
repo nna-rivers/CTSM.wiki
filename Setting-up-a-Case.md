@@ -103,6 +103,18 @@ cd $casename
 ./*.submit
 ```
 
+NFE5:
+
+```
+set casename = NFE512a
+./create_newcase -case $casename -res n12a_n12a -compset NFE5 -mach cheyenne_intel
+cd $casename
+./cesm_setup
+./xmlchange DOUT_S=FALSE,INFO_DBUG=2,HIST_OPTION=nsteps,HIST_N=1
+./*.build
+./*.submit
+```
+
 
 Some tips:
 
