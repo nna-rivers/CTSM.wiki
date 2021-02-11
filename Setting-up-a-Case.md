@@ -147,5 +147,6 @@ Some tips:
    - edit Buildconf/ctsmconf/lnd_in, this file will automatically be copied into the run directory every time the model is run by line 49 of ctsm.buildnml.csh.
    - remember that ctsm.buildnml.csh is executed when the model runs.   So if you change lnd_in (or other case settings) between the time you submit and the model runs, those changes will be used.
 - The WRF namelist file is defined in rasm_nna/models/atm/wrf/bld/wrf.buildnml.csh.  The namelist is catted from that file.  Be careful, there are two namelists, one for RASM 50/25km and the other for NNA 12km.  If you are going to modify that namelist settings, make sure you do it to the correct group.  The wrf.buildnml.csh file is copied into your $CASE/Buildconf directory.  You should edit that version if you are working in a case.  If you want those changes to take effect in future cases, you need to copy that file back to the models/atm/wrf/bld directory.
+- The default calendar is noleap except for the NF* n12a configurations where the default is gregorian.  To change back to noleap, set CALENDAR in env_build.xml to NO_LEAP and set use_leap_years=.false. in user_nl_cice. 
 
        
