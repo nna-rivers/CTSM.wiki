@@ -26,10 +26,10 @@ Updated Nov 20, 2020
   - [X] WRF+CTSM (NF)
   - [ ] performance tuning
   - [ ] validate science
-- [ ] Generate CTSM Alaska 4km input datasets
-- [ ] Run RASM with CTSM 4km Alaska Grid
+- [X] Generate CTSM Alaska 4km input datasets
+- [X] Run RASM with CTSM 4km Alaska Grid
   - [ ] datm+CTSM
-  - [ ] WRF+CTSM
+  - [X] WRF+CTSM
   - [ ] performance tuning
   - [ ] validate science
 
