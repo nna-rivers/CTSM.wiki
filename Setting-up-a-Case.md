@@ -115,6 +115,18 @@ cd $casename
 ./*.submit
 ```
 
+### Setting up NNA 4km NFE5 (WRF+CTSM with ERA data ocean/ice) test/debug configurations:
+
+```
+set casename = NFE504a
+./create_newcase -case $casename -res n04a_n04a -compset NFE5 -mach cheyenne_intel
+cd $casename
+./cesm_setup
+./xmlchange DOUT_S=FALSE
+./*.build
+./*.submit
+```
+
 
 Some tips:
 
