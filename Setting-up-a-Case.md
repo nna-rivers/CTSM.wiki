@@ -16,8 +16,6 @@ git clone https://github.com/apcraig/ctsm
 cd ctsm
 git checkout hh.ppe.n08_ctsm5.1.dev023_rasm   (this should be the default branch)
 ./manage_externals/checkout_externals -e Externals_CLM.cfg 
-edit src/fates/main/FatesInterfaceMod.F90
-   at line 862, change use CLMFatesParamInterfaceMod to use CLMFates_ParamInterfaceMod
 ./genf90_script.csh
 ```
 
