@@ -6,7 +6,7 @@ This summarizes how to checkout the RASM/CTSM model and setup a case.   This wor
 
 ***
 
-### To check out with new CTSM:
+### To check out the latest version:
 
 ```
 setenv NPSREPO https://svn.nps.edu/repos/racm
