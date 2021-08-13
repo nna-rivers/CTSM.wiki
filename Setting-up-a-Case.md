@@ -12,9 +12,8 @@ This summarizes how to checkout the RASM/CTSM model and setup a case.   This wor
 setenv NPSREPO https://svn.nps.edu/repos/racm
 svn co $NPSREPO/rasm/branches/nna rasm_nna
 cd rasm_nna/models/lnd
-git clone https://github.com/apcraig/ctsm
+git clone https://github.com/nna-rivers/ctsm
 cd ctsm
-git checkout hh.ppe.n08_ctsm5.1.dev023_rasm   (this should be the default branch)
 ./manage_externals/checkout_externals -e Externals_CLM.cfg 
 ./genf90_script.csh
 ```
@@ -24,11 +23,11 @@ git checkout hh.ppe.n08_ctsm5.1.dev023_rasm   (this should be the default branch
 ```
 setenv NPSREPO https://svn.nps.edu/repos/racm
 #svn co $NPSREPO/rasm/branches/nna rasm_nna
-svn co $NPSREPO/rasm/branch_tags/nna_tags/nna_06_trunkr2051 rasm_nna
-cd rasm_nna/models/lnd
+svn co $NPSREPO/rasm/branch_tags/nna_tags/nna_06_trunkr2051 rasm_nna.old
+cd rasm_nna.old/models/lnd
 git clone https://github.com/nna-rivers/ctsm
 cd ctsm
-git checkout nna-rasm   (this should be the default branch)
+git checkout 30be255
 ./manage_externals/checkout_externals -e Externals_CLM.cfg 
 edit src/fates/main/FatesInterfaceMod.F90
    at line 862, change use CLMFatesParamInterfaceMod to use CLMFates_ParamInterfaceMod
