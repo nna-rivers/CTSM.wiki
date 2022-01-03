@@ -144,7 +144,12 @@ cd $casename
 Some tips:
 
 - casename can be any name you want.  It can be useful to setup a sequence of cases NFR50a, NFR50b, NFR50c, etc as progress is made to preserve earlier results for comparison.  You will have to setup and build each case from scratch.  In general, running a case multiple times (which is typical during debugging and testing) will overwrite prior results.  You do not have to use the variable casename above, that name can also be hardwired into the ./create_newcase command line.
-- The xmlchange noted above turns off short term archiving, increases some output in the log files, and turns on coupler history files each timestep.  These can also be changed by editing env_run.xml directly.
+- The xmlchange noted above turns off short term archiving, increases some output in the log files, and turns on coupler history files each timestep.  These can also be changed by editing env_run.xml directly.  In production, recommend using 
+
+   ```
+   ./xmlchange DOUT_S=TRUE,INFO_DBUG=1,HIST_OPTION=nmonths,HIST_N=1
+   ```
+
 - The run directory on cheyenne will be /glade/scratch/$username/$casename/run.  You can find log and history files there.
 - The coupler history file variable names have a particular naming convention.  "l2x" are fields sent to the coupler from the land model.  "x2l" are fields sent to the land model from the coupler.
 - WRF can take several minutes to build and it will always build from scratch when running *.build.  If changes are made to another component, you can turn off the WRF build by editing the *.build file.  Search for
