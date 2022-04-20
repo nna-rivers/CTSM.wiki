@@ -1,8 +1,34 @@
 
 ## This summarizes how to checkout the model and setup a case.  
-### Updated Aug 12, 2021.
+### Updated Apr 20, 2022.
 
 This summarizes how to checkout the RASM/CTSM model and setup a case.   This works on cheyenne.
+
+***
+
+### Production Setup
+
+```
+set casename = NNA.4km.h1990.ERA5.001
+set casename = NNA.4km.fPGWa.2030.001
+```
+
+where h/f=historical/future, 1990 is the case start year, ERA5 is the forcing, 001 is the run id.
+
+```
+./create_newcase -case $casename -res n04a_n04a -compset NFE5 -mach cheyenne_intel
+cd $casename
+./xmlchange DOUT_S=TRUE
+./xmlchange STOP_OPTION=nmonth
+./xmlchange STOP_N=1
+./xmlchange RUN_STARTDATE=yyyy-mm-dd     (user sets appropriate start date)
+./xmlchange RESUBMIT=11
+./cesm_setup
+./*.build
+./*.submit
+```
+
+This will automatically resubmit the job 11 times, RESUBMIT is decremented with each resubmission and then stopped when RESUBMIT=0.  You can update the RESUBMIT value anytime (setting it to 0 to stop resubmission or increasing the value to extend the run).
 
 ***
 
