@@ -21,14 +21,17 @@ cd $casename
 ./xmlchange DOUT_S=TRUE
 ./xmlchange STOP_OPTION=nmonth
 ./xmlchange STOP_N=1
-./xmlchange RUN_STARTDATE=yyyy-mm-dd     (user sets appropriate start date)
-./xmlchange RESUBMIT=11
+./xmlchange RUN_STARTDATE=2012-05-01
+./xmlchange RESUBMIT=13
+./xmlchange SSTICE_YEAR_ALIGN 2012
+./xmlchange SSTICE_YEAR_START 2012
+./xmlchange SSTICE_YEAR_END 2013
 ./cesm_setup
 ./*.build
 ./*.submit
 ```
 
-This will automatically resubmit the job 11 times, RESUBMIT is decremented with each resubmission and then stopped when RESUBMIT=0.  You can update the RESUBMIT value anytime (setting it to 0 to stop resubmission or increasing the value to extend the run).
+This will automatically resubmit the job 13 times, RESUBMIT is decremented with each resubmission and then stopped when RESUBMIT=0.  You can update the RESUBMIT value anytime (setting it to 0 to stop resubmission or increasing the value to extend the run).
 
 ***
 
