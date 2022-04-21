@@ -28,6 +28,7 @@ cd $casename
 ./xmlchange SSTICE_YEAR_END 2013
 ./cesm_setup
 ./*.build
+# edit $casename.run, change queue run length
 ./*.submit
 ```
 
