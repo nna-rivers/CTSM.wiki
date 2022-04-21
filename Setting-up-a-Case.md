@@ -9,7 +9,7 @@ This summarizes how to checkout the RASM/CTSM model and setup a case.   This wor
 ### Production Setup
 
 ```
-set casename = NNA.4km.h1990.ERA5.001
+set casename = NNA.4km.hERA5.1990.001
 set casename = NNA.4km.fPGWa.2030.001
 ```
 
