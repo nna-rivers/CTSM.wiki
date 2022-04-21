@@ -23,9 +23,9 @@ cd $casename
 ./xmlchange STOP_N=1
 ./xmlchange RUN_STARTDATE=2012-05-01
 ./xmlchange RESUBMIT=13
-./xmlchange SSTICE_YEAR_ALIGN 2012
-./xmlchange SSTICE_YEAR_START 2012
-./xmlchange SSTICE_YEAR_END 2013
+./xmlchange SSTICE_YEAR_ALIGN=2012
+./xmlchange SSTICE_YEAR_START=2012
+./xmlchange SSTICE_YEAR_END=2013
 ./cesm_setup
 ./*.build
 # edit $casename.run, change queue run length
