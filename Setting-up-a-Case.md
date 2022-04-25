@@ -1,6 +1,6 @@
 
 ## This summarizes how to checkout the model and setup a case.  
-### Updated Apr 20, 2022.
+### Updated Apr 25, 2022.
 
 This summarizes how to checkout the RASM/CTSM model and setup a case.   This works on cheyenne.
 
@@ -27,6 +27,9 @@ cd $casename
 ./xmlchange SSTICE_YEAR_START=2012
 ./xmlchange SSTICE_YEAR_END=2013
 ./cesm_setup
+# edit Buildconf/ctsm.buildnml.csh, comment out 
+#   cp $CODEROOT/lnd/ctsm/bld_rasm/namelist_files/lnd_in.$RESOLUTION $CASEBUILD/ctsmconf/lnd_in
+# edit Buildconf/ctsmconf/lnd_in and update the IC if needed
 ./*.build
 # edit $casename.run, change queue run length
 ./*.submit
