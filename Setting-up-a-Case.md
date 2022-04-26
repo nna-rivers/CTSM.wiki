@@ -31,7 +31,9 @@ cd $casename
 #   cp $CODEROOT/lnd/ctsm/bld_rasm/namelist_files/lnd_in.$RESOLUTION $CASEBUILD/ctsmconf/lnd_in
 # edit Buildconf/ctsmconf/lnd_in and update the IC if needed
 ./*.build
-# edit $casename.run, change queue run length
+# edit $casename.run, 
+#   change queue run length
+#   uncomment nna_postproc_all.csh line
 ./*.submit
 ```
 
