@@ -23,9 +23,9 @@ cd $casename
 ./xmlchange STOP_N=1
 ./xmlchange RUN_STARTDATE=2012-05-01
 ./xmlchange RESUBMIT=13
-./xmlchange SSTICE_YEAR_ALIGN=2012
-./xmlchange SSTICE_YEAR_START=2012
-./xmlchange SSTICE_YEAR_END=2013
+./xmlchange SSTICE_YEAR_ALIGN=1989
+./xmlchange SSTICE_YEAR_START=1989
+./xmlchange SSTICE_YEAR_END=2020
 ./cesm_setup
 # edit Buildconf/ctsm.buildnml.csh, comment out 
 #   cp $CODEROOT/lnd/ctsm/bld_rasm/namelist_files/lnd_in.$RESOLUTION $CASEBUILD/ctsmconf/lnd_in
