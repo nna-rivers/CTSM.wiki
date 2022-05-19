@@ -21,8 +21,8 @@ cd $casename
 ./xmlchange DOUT_S=TRUE
 ./xmlchange STOP_OPTION=nmonth
 ./xmlchange STOP_N=1
-./xmlchange RUN_STARTDATE=2012-05-01
-./xmlchange RESUBMIT=13
+./xmlchange RUN_STARTDATE=1989-06-01
+./xmlchange RESUBMIT=12
 ./xmlchange SSTICE_YEAR_ALIGN=1989
 ./xmlchange SSTICE_YEAR_START=1989
 ./xmlchange SSTICE_YEAR_END=2020
