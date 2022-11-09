@@ -34,6 +34,7 @@ cd $casename
 # edit $casename.run, 
 #   change queue run length
 #   uncomment nna_postproc_all.csh line
+# check whether prescribed_ice_fill = .true. needs to be added to user_nl_cice
 ./*.submit
 ```
 
