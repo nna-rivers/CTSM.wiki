@@ -9,4 +9,6 @@
 * **NNA.12km.hERA5.2012.001** - 5/19/22.  3 month historical test run from July, 1, 2012 using older "211220" wrf input data with base_temp=280.
 * **NNA.12km.hERA5.2012.002** - 5/19/22.  3 month historical test run from July, 1, 2012 using newer "220518" wrf input data with base_temp=268.
 * **NNA.12km.hERA5.2012.003** - 1/29/23.  1 month historical test run from July, 1, 2012 current code base, to establish baseline run vs test PGW run.
+* **NNA.12km.fPGWa.2012.004** - 1/30/23.  1 month test run using modified met_em files from July, 1, 2012 current code base with standard 2012 SST/Ice forcing.
+
 
