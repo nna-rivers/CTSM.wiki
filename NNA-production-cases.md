@@ -16,5 +16,5 @@
 * **NNA.12km.fPGWa.2056.008** - 2/12/23.  1 month test run using modified met_em files (44 year delta with 2056 date) from July, 1, 2012 current code base with updated 230214 2056 SST/Ice forcing.  Topo smoothing on boundary is OFF.
 * **NNA.12km.fPGWa.2056.009** - 2/24/23.  Same as NNA.12km.fPGWa.2056.008 with new ctsm initial condition and longer run. 1 year test run using modified met_em files (44 year delta with 2056 date) from July, 1, 2012 current code base with updated 230214 2056 SST/Ice forcing.  Topo smoothing on boundary is OFF.  CTSM initial condition PGW_high_init_hh_12km.clm2.r.2056-07-01-00000.nc.  Note that WRF block size is 14x8
 * **NNA.12km.fPGWa.2056.010** - 2/24/23.  Same as NNA.12km.fPGWa.2056.009 but with OpenMP pe layout.
-* **NNA.12km.fPGWa.2056.011** - 2/27/23.  Same as NNA.12km.fPGWa.2056.009 but different WRF pe count
-* **NNA.12km.fPGWa.2056.012** - 2/27/23.  Same as NNA.12km.fPGWa.2056.010 but with different WRF OpenMP pe count.
+* **NNA.12km.fPGWa.2056.011** - 2/27/23.  Same as NNA.12km.fPGWa.2056.009 but different WRF pe count, MPI-only.
+* **NNA.12km.fPGWa.2056.012** - 2/27/23.  Same as NNA.12km.fPGWa.2056.010 but with different WRF MPI-OpenMP pe count.
