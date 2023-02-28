@@ -11,8 +11,8 @@
 * **NNA.12km.hERA5.2012.003** - 1/29/23.  1 month historical test run from July, 1, 2012 current code base, to establish baseline run vs test PGW run.  Topo smoothing on boundary is ON.
 * **NNA.12km.fPGWa.2012.004** - 1/30/23.  1 month test run using modified met_em files (45 year delta with 2012 date) from July, 1, 2012 current code base with standard 2012 SST/Ice forcing.  Topo smoothing on boundary is OFF.
 * **NNA.12km.fPGWa.2056.005** - 1/31/23.  1 month test run using modified met_em files (44 year delta with 2056 date) from July, 1, 2012 current code base with modified 2056 SST/Ice forcing.  Topo smoothing on boundary is OFF.
-* **NNA.12km.hERA5.2012.006** - 2/12/23.  1 month historical test run from July, 1, 2012 current code base.  Uses OpenMP pe layout.  Topo smoothing on boundary is OFF.
-* **NNA.12km.hERA5.2012.007** - 2/12/23.  1 month historical test run from July, 1, 2012 current code base.  Uses OpenMP pe layout.  Topo smoothing on boundary is OFF.  Uses OpenMP.
+* **NNA.12km.hERA5.2012.006** - 2/12/23.  1 month historical test run from July, 1, 2012 current code base.  Topo smoothing on boundary is OFF.
+* **NNA.12km.hERA5.2012.007** - 2/12/23.  1 month historical test run from July, 1, 2012 current code base.  Topo smoothing on boundary is OFF.  Uses OpenMP.
 * **NNA.12km.fPGWa.2056.008** - 2/12/23.  1 month test run using modified met_em files (44 year delta with 2056 date) from July, 1, 2012 current code base with updated 230214 2056 SST/Ice forcing.  Topo smoothing on boundary is OFF.
 * **NNA.12km.fPGWa.2056.009** - 2/24/23.  Same as NNA.12km.fPGWa.2056.008 with new ctsm initial condition. 1 month test run using modified met_em files (44 year delta with 2056 date) from July, 1, 2012 current code base with updated 230214 2056 SST/Ice forcing.  Topo smoothing on boundary is OFF.  CTSM initial condition PGW_high_init_hh_12km.clm2.r.2056-07-01-00000.nc.
 * **NNA.12km.fPGWa.2056.010** - 2/24/23.  Same as NNA.12km.fPGWa.2056.009 but with OpenMP pe layout.
