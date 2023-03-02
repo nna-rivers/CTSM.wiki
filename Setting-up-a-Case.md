@@ -42,6 +42,17 @@ This will automatically resubmit the job 13 times, RESUBMIT is decremented with 
 
 ***
 
+Notes for PGW
+- configure.wrf compile with GHG, in wrf.buildexe.csh
+- copy in CAMtr_volume_mixing_ratio file to run directory, in wrf.buildnml.csh
+- WRF bc dataset, boundvers in wrf.buildnml.csh
+- CTSM initial condition file, in lnd_in
+- user_docn SST dataset
+- cice SST/CI dataset, SSTICE vars in env_run
+- RUN_STARTDATE
+
+***
+
 ### To check out the latest version:
 
 ```
