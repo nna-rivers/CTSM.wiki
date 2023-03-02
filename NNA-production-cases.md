@@ -18,3 +18,4 @@
 * **NNA.12km.fPGWa.2056.010** - 2/24/23.  Same as NNA.12km.fPGWa.2056.009 but with OpenMP pe layout.
 * **NNA.12km.fPGWa.2056.011** - 2/27/23.  Same as NNA.12km.fPGWa.2056.009 but different WRF pe count, MPI-only.
 * **NNA.12km.fPGWa.2056.012** - 2/27/23.  Same as NNA.12km.fPGWa.2056.010 but with different WRF MPI-OpenMP pe count.
+* **NNA.12km.fPGWa.2056.013** - 3/2/23.  Same as NNA.12km.fPGWa.2056.009 but GHG compile/run in WRF, 230301 ocn/ice files.  WRF block size is 11x11.
