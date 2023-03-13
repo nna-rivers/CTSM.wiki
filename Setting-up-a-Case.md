@@ -15,6 +15,8 @@ set casename = NNA.4km.fPGWa.2030.001
 
 where h/f=historical/future, 1990 is the case start year, ERA5 is the forcing, 001 is the run id.
 
+There are now multiple compsets, NFE5 is the historical, NFE5m is the PGW median, NFE5h is the PGW high
+
 ```
 ./create_newcase -case $casename -res n04a_n04a -compset NFE5 -mach cheyenne_intel
 cd $casename
