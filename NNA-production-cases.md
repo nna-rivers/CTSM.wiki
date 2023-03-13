@@ -19,3 +19,4 @@
 * **NNA.12km.fPGWa.2056.011** - 2/27/23.  Same as NNA.12km.fPGWa.2056.009 but different WRF pe count, MPI-only.
 * **NNA.12km.fPGWa.2056.012** - 2/27/23.  Same as NNA.12km.fPGWa.2056.010 but with different WRF MPI-OpenMP pe count.
 * **NNA.12km.fPGWa.2056.013** - 3/2/23.  Same as NNA.12km.fPGWa.2056.009 but GHG compile/run in WRF, 230301 ocn/ice files.  WRF block size is 11x11.
+* **NNA.12km.fPGWm.2056.014** - 3/12/23.  Same as NNA.12km.fPGWa.2056.013 but median setup.  Uses median WRF bdy files, median SST/CI files, PGW_high_init_hh_12km.clm2.r.2056-07-01-00000.nc.
