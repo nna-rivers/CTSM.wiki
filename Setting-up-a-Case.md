@@ -1,6 +1,6 @@
 
 ## This summarizes how to checkout the model and setup a case.  
-### Updated Apr 25, 2022.
+### Updated Mar 13, 2023.
 
 This summarizes how to checkout the RASM/CTSM model and setup a case.   This works on cheyenne.
 
