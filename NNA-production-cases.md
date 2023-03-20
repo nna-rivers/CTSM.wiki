@@ -1,8 +1,15 @@
+
+color key
+
+* $\textcolor{blue}{\textsf{blue = production}}$
+* $\textcolor{pink}{\textsf{pink = buggy run}}$
+
+
 ## 4km
 
-* **NNA.4km.hERA5.2012.001** - 4/22/22.  14 month historical test run from May, 1, 2012.  CTSM was incorrectly started from July 1, 2012.
+* **$\textcolor{pink}{\textsf{NNA.4km.hERA5.2012.001}}$** - 4/22/22.  14 month historical test run from May, 1, 2012.  CTSM was incorrectly started from July 1, 2012.
 * **NNA.4km.hERA5.2012.002** - 4/26/22.  Test run with CTSM initial condition on May 1, 2012 to compare to NNA.4km.hERA5.2012.001.
-* **<span style="color:blue">NNA.4km.hERA5.1989.003</span>** - 5/24/22.  June 1, 1989 initial condition, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
+* **$\textcolor{blue}{\textsf{NNA.4km.hERA5.1989.003}}$** - 5/24/22.  June 1, 1989 initial condition, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
 
 ## 12km
 
@@ -18,7 +25,7 @@
 * **NNA.12km.fPGWa.2056.010** - 2/24/23.  Same as NNA.12km.fPGWa.2056.009 but with OpenMP pe layout.
 * **NNA.12km.fPGWa.2056.011** - 2/27/23.  Same as NNA.12km.fPGWa.2056.009 but different WRF pe count, MPI-only.
 * **NNA.12km.fPGWa.2056.012** - 2/27/23.  Same as NNA.12km.fPGWa.2056.010 but with different WRF MPI-OpenMP pe count.
-* **NNA.12km.fPGWa.2056.013** - 3/2/23.  Same as NNA.12km.fPGWa.2056.009 but GHG compile/run in WRF, 230301 ocn/ice files.  WRF block size is 11x11.  Had WRF boundary forcing bugs and other setup issues.
-* **NNA.12km.fPGWm.2056.014** - 3/12/23.  Same as NNA.12km.fPGWa.2056.013 but median setup.  Uses median WRF bdy files, median SST/CI files, PGW_high_init_hh_12km.clm2.r.2056-07-01-00000.nc.  Had WRF boundary forcing bugs and other setup issues.
+* **$\textcolor{pink}{\textsf{NNA.12km.fPGWa.2056.013}}$** - 3/2/23.  Same as NNA.12km.fPGWa.2056.009 but GHG compile/run in WRF, 230301 ocn/ice files.  WRF block size is 11x11.  Had WRF boundary forcing bugs and other setup issues.
+* **$\textcolor{pink}{\textsf{NNA.12km.fPGWm.2056.014}}$** - 3/12/23.  Same as NNA.12km.fPGWa.2056.013 but median setup.  Uses median WRF bdy files, median SST/CI files, PGW_high_init_hh_12km.clm2.r.2056-07-01-00000.nc.  Had WRF boundary forcing bugs and other setup issues.
 * **NNA.12km.fPGWh.2056.015** - 3/20/23.  NNA 12km high PGW test case with GHG compile/run in WRF, 230301 high ocn/ice files, CTSM 12km high ic, WRF bdy files 230319pgwh.  
 * **NNA.12km.fPGWm.2056.016** - 3/20/23.  NNA 12km median PGW test case with GHG compile/run in WRF, 230301 ocn/ice files, CTSM 12km median ic, WRF bdy files 230319pgwm.  
