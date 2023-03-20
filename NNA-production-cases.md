@@ -2,7 +2,7 @@
 
 * **NNA.4km.hERA5.2012.001** - 4/22/22.  14 month historical test run from May, 1, 2012.  CTSM was incorrectly started from July 1, 2012.
 * **NNA.4km.hERA5.2012.002** - 4/26/22.  Test run with CTSM initial condition on May 1, 2012 to compare to NNA.4km.hERA5.2012.001.
-* **NNA.4km.hERA5.1989.003** - 5/24/22.  June 1, 1989 initial condition, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
+* **<span style="color:blue">NNA.4km.hERA5.1989.003</span>** - 5/24/22.  June 1, 1989 initial condition, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
 
 ## 12km
 
