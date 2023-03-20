@@ -2,7 +2,7 @@
 color key
 
 * $\textcolor{blue}{\textsf{blue = production}}$
-* $\textcolor{pink}{\textsf{pink = buggy run}}$
+* $\textcolor{pink}{\textsf{pink = particularly buggy run}}$
 
 
 ## 4km
