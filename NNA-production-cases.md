@@ -31,3 +31,4 @@ color key
 * **$\textcolor{pink}{\textsf{NNA.12km.fPGWm.2056.014}}$** - 3/12/23.  Same as NNA.12km.fPGWa.2056.013 but median setup.  Uses median WRF bdy files, median SST/CI files, PGW_high_init_hh_12km.clm2.r.2056-07-01-00000.nc.  Had WRF boundary forcing bugs and other setup issues.
 * **NNA.12km.fPGWh.2056.015** - 3/20/23.  NNA 12km high PGW test case with GHG compile/run in WRF, 230301 high ocn/ice files, CTSM 12km high ic, WRF bdy files 230319pgwh.  
 * **NNA.12km.fPGWm.2056.016** - 3/20/23.  NNA 12km median PGW test case with GHG compile/run in WRF, 230301 ocn/ice files, CTSM 12km median ic, WRF bdy files 230319pgwm.  
+* **NNA.12km.hASD1.2012.017** - 4/20/23.  NNA 12km run forced with CESM-LE2-1031.002 data plus hERA5 SST/CI and hERA5 2012 CTSM IC.  Run on gust.
