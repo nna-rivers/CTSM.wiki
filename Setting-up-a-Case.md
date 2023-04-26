@@ -55,6 +55,17 @@ Notes for PGW
 
 ***
 
+Notes for ASD
+
+- check calendar is NO_LEAP
+- set use_leap_years=.false. in ice_in
+- check WRF bc filenames
+- check CTSM IC
+- check SST/CI dataset
+- check RUN_STARTDATE
+
+***
+
 ### To check out the latest version:
 
 ```
