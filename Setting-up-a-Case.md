@@ -63,6 +63,7 @@ Notes for ASD
 - check CTSM IC
 - check SST/CI dataset
 - check RUN_STARTDATE
+- turn on CICE fill, prescribed_ice_fill = .true. in ice_in
 
 ***
 
