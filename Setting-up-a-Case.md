@@ -64,6 +64,7 @@ Notes for ASD
 - check SST/CI dataset
 - check RUN_STARTDATE
 - turn on CICE fill, prescribed_ice_fill = .true. in ice_in
+- set stream_fillread in cice, stream_fillread = '/glade/u/home/tcraig/inputdata/ice/cice/map_0.25x0.25_n12a_nn_230427.nc'
 
 ***
 
