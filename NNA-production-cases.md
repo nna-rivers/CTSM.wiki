@@ -10,7 +10,7 @@ color key
 * **$\textcolor{pink}{\textsf{NNA.4km.hERA5.2012.001}}$** - 4/22/22.  14 month historical test run from May, 1, 2012.  CTSM was incorrectly started from July 1, 2012.
 * **NNA.4km.hERA5.2012.002** - 4/26/22.  Test run with CTSM initial condition on May 1, 2012 to compare to NNA.4km.hERA5.2012.001.
 * **$\textcolor{blue}{\textsf{NNA.4km.hERA5.1989.003}}$** - 5/24/22.  June 1, 1989 initial condition, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
-* **$\textcolor{blue}{\textsf{NNA.4km.fPGWh.2033.004}}$** - 3/27/23.  June 1, 2033 high initial condition, -DCLWRFGHG, PGW high WRF/SST/CI forcing, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
+* **$\textcolor{blue}{\textsf{NNA.4km.fPGWh.2033.004}}$** - 3/27/23.  June 1, 2033 high initial condition, -DCLWRFGHG, PGW high WRF/SST/CI forcing, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.  Had to rerun Sep 1, 2045 to Dec 1, 2045 due to corrupt data, verified bit-for-bit, overwrote old data for this period.
 * **$\textcolor{blue}{\textsf{NNA.4km.fPGWm.2033.005}}$** - 3/27/23.  June 1, 2033 median initial condition, -DCLWRFGHG, PGW median WRF/SST/CI forcing, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
 
 ## 12km
@@ -33,3 +33,4 @@ color key
 * **NNA.12km.fPGWm.2056.016** - 3/20/23.  NNA 12km median PGW test case with GHG compile/run in WRF, 230301 ocn/ice files, CTSM 12km median ic, WRF bdy files 230319pgwm.  
 * **NNA.12km.hASD1.2012.017** - 4/20/23.  NNA 12km run forced with CESM-LE2-1031.002 data plus hERA5 SST/CI and hERA5 2012 CTSM IC.  Run on gust.
 * **NNA.12km.hASD1.2012.018** - 5/3/23.  NNA 12km run forced with CESM-LE2-1031.002 data plus hERA5 SST and ASD 1031.002 CI.  This is not useful.  Run on gust.
+* **NNA.12km.hC2LE2.2012.019** - 5/25/23.  NNA 12km run forced with CESM-LE2-1031.002 atm and SST/SIC data.  Uses CTSM 12km ERA5 IC.  Run on gust.
