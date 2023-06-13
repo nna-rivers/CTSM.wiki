@@ -58,13 +58,13 @@ Notes for PGW
 Notes for ASD
 
 - check calendar is NO_LEAP
+- check RUN_STARTDATE
 - set use_leap_years=.false. in ice_in
+- turn on CICE fill, prescribed_ice_fill = .true. in ice_in
+- set stream_fillread in cice, stream_fillread = '/glade/u/home/tcraig/inputdata/ice/cice/map_0.25x0.25_n12a_nn_230427.nc'
 - check WRF bc filenames
 - check CTSM IC
 - check SST/CI dataset
-- check RUN_STARTDATE
-- turn on CICE fill, prescribed_ice_fill = .true. in ice_in
-- set stream_fillread in cice, stream_fillread = '/glade/u/home/tcraig/inputdata/ice/cice/map_0.25x0.25_n12a_nn_230427.nc'
 - set WRF CPP GHG and copy in CAMtr_volume_mixing_ratio file to run directory, in wrf.buildnml.csh
 
 ***
