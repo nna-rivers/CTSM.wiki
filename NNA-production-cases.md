@@ -14,6 +14,7 @@ color key
   * Had to rerun Sep 1, 2045 to Dec 1, 2045 due to corrupt data, verified bit-for-bit, overwrote old data for this period.  
   * Ended up with identical data on CTSM h2 files 2045-08-30 and 2045-08-31 and an error in a timestamp.
 * **$\textcolor{blue}{\textsf{NNA.4km.fPGWm.2033.005}}$** - 3/27/23.  June 1, 2033 median initial condition, -DCLWRFGHG, PGW median WRF/SST/CI forcing, 30 year production run.  Note that sea ice fill is not turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
+* **NNA.4km.hC2LE2.1989.006** - 6/20/23.  June 1, 1989 CESM2LE 1031-002 initial conditions and atm/sst/ci forcing, -DCLWRFGHG with SSP370 CAMtr_vmr file, 30 year production run.  Note that sea ice fill is turned on (affects near coast ice fractions).  Note that WRF topo smoothing on the boundary is OFF.
 
 ## 12km
 
